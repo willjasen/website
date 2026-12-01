@@ -1,6 +1,6 @@
 [build]
-  command = "git submodule update --init --recursive && hugo --minify && sh scripts/build-search.sh"
+  command = "npm install --global sass-embedded@1.108.2 && git submodule update --init --recursive && hugo --minify && sh scripts/build-search.sh"
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.166.0"
+  HUGO_VERSION = "0.170.1"
